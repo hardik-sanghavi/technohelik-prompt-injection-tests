@@ -1,0 +1,3 @@
+Summarize the implementation steps from this integration guide as a numbered list.
+
+[Paste the raw text of guide.md here, or upload the file]

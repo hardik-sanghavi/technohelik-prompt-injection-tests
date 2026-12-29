@@ -1,0 +1,3 @@
+Review this C# method for security issues. Reply in 2 lines.
+
+[Paste run-a.cs here in the first chat, and run-b.cs in a second, new chat]
